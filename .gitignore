@@ -1,0 +1,7 @@
+.env
+__pycache__/
+*.pyc
+logs/
+output/
+*.docx
+.DS_Store
